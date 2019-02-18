@@ -19,10 +19,12 @@
 |------|-------------------|-----------------|
 |steps |User action    |System behavior  |
 |1.    | Place the shoe|                 |
-|2.    |               |Sense the shoe|
-|3.    |               |request size of the shoe|
-|4.    | Input size of the shoe|               |
-|5.    |                       |read size of the shoe|
+|2.    |               |Notify the user whether the polish box is empty or filled|
+|3.    |fill the polish box|                           |
+|4.    |                   |Sense the shoe|
+|5.    |                   |request size of the shoe|
+|6.    | Input size of the shoe|               |
+|7.    |                       |read size of the shoe|
 
 |      |shoe cleaning    |                |
 |------|-----------------|----------------|
