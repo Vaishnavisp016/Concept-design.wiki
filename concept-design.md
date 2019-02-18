@@ -23,4 +23,29 @@
 |3.    |               |request size of the shoe|
 |4.    | Input size of the shoe|               |
 |5.    |                       |read size of the shoe|
+
+|      |shoe cleaning    |                |
+|------|-----------------|----------------|
+|steps |User action      |System behavior  |
+|1.    |                 |detect the dirt  |
+|2.    |                 | clean the dirt |
+|3.    |                 | dispense the dirt|
+
+|      |Polishing the shoe|                |
+|------|------------------|----------------|
+|steps |User action       |System behavior |
+|1.    |                  |load the shoe polish|
+|2.    |                  |extract the shoe polish|
+|3.    |                  |spread the shoe polish over the shoe|
+|4.    |                  |polish the shoe  |
+
+|      |Display the shoe  |                |
+|------|------------------|----------------|
+|steps |User action       |System behavior |
+|1.    |                  |Notify the user that polishing process is completed|
+|2.    |                  |dispense the shoe |
+|3.    |collect the shoe  |                  |
+
+
               
+    
