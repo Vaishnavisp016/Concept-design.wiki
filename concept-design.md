@@ -51,5 +51,5 @@
 ![screenshot 8](https://user-images.githubusercontent.com/47131221/52957985-107b6780-33b9-11e9-9cf1-d0cb5e85043c.png)
 
  ## Glass box representation
-    ![img-20190218-wa0006](https://user-images.githubusercontent.com/47131221/52958588-643a8080-33ba-11e9-81d0-0b5874fbb4fa.jpg)         
+![img-20190218-wa0006](https://user-images.githubusercontent.com/47131221/52958588-643a8080-33ba-11e9-81d0-0b5874fbb4fa.jpg)        
     
