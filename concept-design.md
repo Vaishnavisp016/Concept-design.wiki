@@ -13,4 +13,14 @@
 2. Shoe cleaning.
 3. Polishing shoe.
 4. Display the shoe.
+## User action and system behavior.
 
+|      |shoe identification|                 |
+|------|-------------------|-----------------|
+|steps |User action    |System behavior  |
+|1.    | Place the shoe|                 |
+|2.    |               |Sense the shoe|
+|3.    |               |request size of the shoe|
+|4.    | Input size of the shoe|               |
+|5.    |                       |read size of the shoe|
+              
