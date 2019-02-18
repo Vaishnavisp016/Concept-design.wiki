@@ -48,7 +48,7 @@
 |2.    |                  |dispense the shoe |
 ## |3.    |collect the shoe  |                  |
 ## Functional tree
-![f tree chart](https://user-images.githubusercontent.com/47131221/52955191-13bf2500-33b2-11e9-8fe7-b8e3fcccff27.png)
+![screenshot 8](https://user-images.githubusercontent.com/47131221/52957985-107b6780-33b9-11e9-9cf1-d0cb5e85043c.png)
 
  ## Glass box representation
              
