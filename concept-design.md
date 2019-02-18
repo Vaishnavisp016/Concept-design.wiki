@@ -46,7 +46,7 @@
 |steps |User action       |System behavior |
 |1.    |                  |Notify the user that polishing process is completed|
 |2.    |                  |dispense the shoe |
-## |3.    |collect the shoe  |                  |
+|3.    |collect the shoe  |                  |
 ## Functional tree
 ![screenshot 8](https://user-images.githubusercontent.com/47131221/52957985-107b6780-33b9-11e9-9cf1-d0cb5e85043c.png)
 
