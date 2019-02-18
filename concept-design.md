@@ -47,6 +47,7 @@
 |1.    |                  |Notify the user that polishing process is completed|
 |2.    |                  |dispense the shoe |
 |3.    |collect the shoe  |                  |
+## Functional tree
 
 
               
