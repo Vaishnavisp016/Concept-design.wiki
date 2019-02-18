@@ -7,7 +7,7 @@
 |2. shoe polish       | polished shoe       |
 |3. size of shoe      |notifications        |
 ## Black box
-![black box 4](https://user-images.githubusercontent.com/47131221/52915110-1c522580-32f6-11e9-9d57-f8d9f8b52e9c.png)
+![screenshot 9](https://user-images.githubusercontent.com/47131221/52959138-897bbe80-33bb-11e9-87ea-d2014ec3599f.png)
 ## Functions of the system
 1. Shoe identification.
 2. Shoe cleaning.
