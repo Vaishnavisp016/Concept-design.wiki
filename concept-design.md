@@ -57,5 +57,5 @@
 |----------|-------|-------|-------|-------|
 |1.sense the shoe| Infrared sensors|capacitive proximity sensors |photoelectric sensors| ultrasonic sensors|
 |2. clean the dirt|shoe wiper    |vaccum pump   |shoe bristle brush|Duster cleaner|
-|3. polishing shoes |horse hair brush|
-    
+|3. polishing shoes |horse hair brush|suede and nubuck|combined(hard and soft)|nylon brushes|
+|4.notifications|burglar alarm|led light|LCD display|Buzzer|    
