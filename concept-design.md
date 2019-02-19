@@ -61,4 +61,7 @@
 |4.notifications|burglar alarm|led light|LCD display|Buzzer| 
    ## Four conceptual models
 Concept 1
-![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)
+![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)       
+
+Concept 2
+![img_20190219_082405](https://user-images.githubusercontent.com/47131221/52987160-122c4600-3420-11e9-84ee-3db57ed02476.JPG)
