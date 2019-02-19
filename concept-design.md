@@ -65,3 +65,6 @@ Concept 1
 
 Concept 2
 ![img_20190219_082405](https://user-images.githubusercontent.com/47131221/52987160-122c4600-3420-11e9-84ee-3db57ed02476.JPG)
+     
+Concept 3
+![img_20190219_084021](https://user-images.githubusercontent.com/47131221/52987683-2bce8d00-3422-11e9-8aff-68a108ab73db.JPG)
