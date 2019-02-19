@@ -58,4 +58,7 @@
 |1.sense the shoe| Infrared sensors|capacitive proximity sensors |photoelectric sensors| ultrasonic sensors|
 |2. clean the dirt|shoe wiper    |vaccum pump   |shoe bristle brush|Duster cleaner|
 |3. polishing shoes |horse hair brush|suede and nubuck|combined(hard and soft)|nylon brushes|
-|4.notifications|burglar alarm|led light|LCD display|Buzzer|    
+|4.notifications|burglar alarm|led light|LCD display|Buzzer| 
+   ## Four conceptual models
+Concept 1
+![img_20190219_081446](https://user-images.githubusercontent.com/47131221/52986799-da70ce80-341e-11e9-9f59-7c8f355ca2a1.JPG)
